@@ -1,0 +1,9 @@
+{
+  "versao": "1.1.0",
+  "arquivo": "Tasker-1.1.0.exe",
+  "tamanho": 14780188,
+  "sha256": "fc4db916f0b9c9348a7cc9e8ff8e983872930280a86998b8fadea7c2c1d58568",
+  "mudancas": [
+    "Botão em Configurações para procurar atualizações e instalar com um clique."
+  ]
+}
