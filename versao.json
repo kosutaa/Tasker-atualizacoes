@@ -1,10 +1,10 @@
 {
-  "versao": "1.1.1",
-  "arquivo": "Tasker-1.1.1.exe",
-  "tamanho": 14816734,
-  "sha256": "a143d02df56f0b4196421ba39486371cdf6f497e095b3a91e6a95c5dc8e45699",
+  "versao": "1.2.0",
+  "arquivo": "Tasker-1.2.0.exe",
+  "tamanho": 14823403,
+  "sha256": "32cff2e272c7726ada2924babb8d7a10afae36a05c36dca2cb101e5280162d8e",
   "mudancas": [
-    "Ícone novo, com moldura escura.",
-    "Os atalhos passam a mostrar o ícone novo sozinhos depois da atualização."
+    "Janela sem a barra do Windows: minimizar, maximizar e fechar ficam no topo do próprio Tasker.",
+    "Fechar com o mouse no meio de uma gravação não deixa mais esse clique na macro."
   ]
 }
