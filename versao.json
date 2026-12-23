@@ -1,9 +1,10 @@
 {
-  "versao": "1.1.0",
-  "arquivo": "Tasker-1.1.0.exe",
-  "tamanho": 14780188,
-  "sha256": "fc4db916f0b9c9348a7cc9e8ff8e983872930280a86998b8fadea7c2c1d58568",
+  "versao": "1.1.1",
+  "arquivo": "Tasker-1.1.1.exe",
+  "tamanho": 14816734,
+  "sha256": "a143d02df56f0b4196421ba39486371cdf6f497e095b3a91e6a95c5dc8e45699",
   "mudancas": [
-    "Botão em Configurações para procurar atualizações e instalar com um clique."
+    "Ícone novo, com moldura escura.",
+    "Os atalhos passam a mostrar o ícone novo sozinhos depois da atualização."
   ]
 }
