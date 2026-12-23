@@ -1,10 +1,10 @@
 {
-  "versao": "1.3.0",
-  "arquivo": "Tasker-1.3.0.exe",
-  "tamanho": 14887988,
-  "sha256": "8baa2e265ac66dbe78688afc5db63d764e9ef4e5b5c3edc316527b3c624b898d",
+  "versao": "1.3.1",
+  "arquivo": "Tasker-1.3.1.exe",
+  "tamanho": 14889296,
+  "sha256": "6fb9eee56b09fe2e0940bb54947b3da25510a3eb27eb53cc02c029b1b498acd9",
   "mudancas": [
-    "O Tasker agora é azul: botões, itens escolhidos, logo e ícone. As cores dos seus ambientes não mudam.",
-    "Se a barra de tarefas ainda mostrar o ícone antigo, feche e abra o Tasker mais uma vez."
+    "As chaves de ligar e desligar ficaram mais fáceis de distinguir.",
+    "O botão de atualizar mostra o número da versão nova."
   ]
 }
