@@ -1,10 +1,10 @@
 {
-  "versao": "1.2.0",
-  "arquivo": "Tasker-1.2.0.exe",
-  "tamanho": 14823403,
-  "sha256": "32cff2e272c7726ada2924babb8d7a10afae36a05c36dca2cb101e5280162d8e",
+  "versao": "1.3.0",
+  "arquivo": "Tasker-1.3.0.exe",
+  "tamanho": 14887988,
+  "sha256": "8baa2e265ac66dbe78688afc5db63d764e9ef4e5b5c3edc316527b3c624b898d",
   "mudancas": [
-    "Janela sem a barra do Windows: minimizar, maximizar e fechar ficam no topo do próprio Tasker.",
-    "Fechar com o mouse no meio de uma gravação não deixa mais esse clique na macro."
+    "O Tasker agora é azul: botões, itens escolhidos, logo e ícone. As cores dos seus ambientes não mudam.",
+    "Se a barra de tarefas ainda mostrar o ícone antigo, feche e abra o Tasker mais uma vez."
   ]
 }
